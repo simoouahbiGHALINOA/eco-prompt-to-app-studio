@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-prompt-to-app-studio",
+  "iv": "gPwx1UPqTlRi3PLx",
+  "authTag": "tmPxz8yOA3cLTgospMRo7w",
+  "ciphertext": "aFm5yyFsGz1Hpb52LyhrUZn6ZGN8Usdcxnfr4Qpe-6iaDzbKJDosNOsgW7jPzFmEP0JkdzqILJbTsREf5Wh_uH2gOtAS-sJpEU1QwZQSYLXIBo2YdKIHDy35WCIUBwli2uxIu0iIRlHn0I9u9aueJ7G3TR8ofi4kldGVQ9qwK3WFjmwZgE6cUSyfSyeT-39xNhWXYz9OxSFcq-CRzqbGyuCMV16wY8-ZJha0ge7NyHnNtWZW4nS-Edo_w0qp0BYDcbURo8avty4bG3Nv-fWoLf8FA49vkCitgI38LhEEEmyyEqn6e7ZxMfKdZvf8ChTR6n9hjlVYXNPRVtRLzGHuSUAd-Rv638G1DQxA8U53qMK5M_ZYRKfNjB6DE45C7yZ0Y0CyOXJMxRY_9KfihiYRjMaIeyefINQiPTsQ5O6R3qej9Bv4nER4SlPIlnEtNtaStGXxal25iQbtVMK-c7xYUgaJMh6Zce8z2cj0WqsdZzW6HnkeeLYTWIC6hWB0A6obHGBUZYDx_RjRGjRALEdgg1G2mTKLkS55NsN1MX_Ltr_TCc_wLdNA-q29zSFb4Wme6JT8KrbXgo97S2SxJUDp_ICd0Sx-siCtJR8eZz-RiAaKHRmvHmsJElqD07Mt6CFHGsCoA-Wp0bfqVWs3DtHe01gEJrUy6zlsZtuulj_0ZbIInkYsodmxIxIEpRbgW9_WGC9C7gzxdF19TvGGJ9yOmzWeEFmfEHGTNpx27GFblAeb5ExTUOrnS3XYqME9FA",
+  "encryptedAt": "2026-12-11T10:30:52.352Z"
+}
