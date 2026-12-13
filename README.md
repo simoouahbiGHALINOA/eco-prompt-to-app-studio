@@ -58,3 +58,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-prompt-to-app-studio) | [README](https://github.com/simoouahbiGHALINOA/eco-prompt-to-app-studio#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-prompt-to-app-studio/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Prompt To App Studio** - Prompt To App Studio is an ECO-SYS project concept for AI-assisted engineering, documented in a dedicated repository.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-prompt-to-app-studio/](https://simoouahbighalinoa.github.io/eco-prompt-to-app-studio/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
