@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 🧩 💡 🧰 🌮 🦦 Prompt To App Studio
+## 🌿 Prompt To App Studio
 
-**About:** Prompt To App Studio is an ECO-SYS project concept for AI-assisted engineering, documented in a dedicated repository.
+**About 🧭:** Prompt To App Studio is an ECO-SYS project concept 🧩 for AI-assisted engineering, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-prompt-to-app-studio/](https://simoouahbighalinoa.github.io/eco-prompt-to-app-studio/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-prompt-to-app-studio/](https://simoouahbighalinoa.github.io/eco-prompt-to-app-studio/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🌮
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦦 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
